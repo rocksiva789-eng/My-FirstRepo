@@ -5,3 +5,6 @@
 //I am also learning about merge conflicts and how to resolve them when they occur
 //I am also learning about pull requests and how to use them to collaborate with other developers on github
 //I am also learning about issues and how to use them to track bugs and feature requests in my projects
+//Hi I am new to git learning commit and push
+//patrudu is jacko
+//r3ew 3rere grghwroighk
